@@ -1,0 +1,24 @@
+{
+  "check_interval": 300,
+  "exam_url": "https://irsafam.org/ielts/timetable?model%5B%5D=cdielts",
+  "location": "",
+  "exam_type": "CDIELTS",
+  "notification": {
+    "email": {
+      "enabled": false,
+      "smtp_server": "smtp.gmail.com",
+      "smtp_port": 587,
+      "email": "your-email@gmail.com",
+      "password": "your-app-password",
+      "to_email": "recipient@example.com"
+    },
+    "desktop": {
+      "enabled": true
+    },
+    "console": {
+      "enabled": true
+    }
+  },
+  "user_agent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36"
+}
+
